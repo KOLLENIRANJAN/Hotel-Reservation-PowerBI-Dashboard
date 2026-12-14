@@ -38,3 +38,10 @@ The objective of this project is to analyze hotel reservation performance and un
 - Learned to create interactive dashboards.
 - Practiced data transformation and visualization.
 - Improved understanding of business performance analysis.
+
+
+## Dashboard Demo
+
+Watch the interactive dashboard demonstration:
+
+[▶ Watch Hotel Reservation Dashboard Demo](recordings/hotel_dashboard_demo.mp4)
